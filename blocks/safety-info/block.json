@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lakesidedigital-product-safety-info-gpsr/safety-info",
+	"version": "1.0.0",
+	"title": "Product Safety Info",
+	"category": "woocommerce",
+	"icon": "shield",
+	"description": "Displays manufacturer, responsible person, identifiers and safety information of a WooCommerce product.",
+	"keywords": [ "gpsr", "safety", "manufacturer" ],
+	"textdomain": "lakesidedigital-product-safety-info-gpsr",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"showHeading": { "type": "boolean", "default": true }
+	},
+	"usesContext": [ "postId", "postType" ],
+	"supports": { "html": false, "align": [ "wide", "full" ], "spacing": { "margin": true, "padding": true } },
+	"editorScript": "file:./index.js"
+}

@@ -1,0 +1,12 @@
+.psig-status { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; line-height: 1.6; white-space: nowrap; }
+.psig-status::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 5px; border-radius: 50%; vertical-align: 0; }
+.psig-status--complete { background: #edfaef; color: #00450c; }
+.psig-status--complete::before { background: #00a32a; }
+.psig-status--incomplete { background: #fcf9e8; color: #614200; }
+.psig-status--incomplete::before { background: #dba617; }
+.psig-status--missing { background: #fcf0f1; color: #8a2424; }
+.psig-status--missing::before { background: #d63638; }
+.column-psig_safety { width: 110px; }
+.psig-documents-list { display: block; margin-bottom: 6px; }
+.psig-doc { display: inline-block; margin: 0 8px 4px 0; padding: 2px 6px; background: #f0f0f1; border-radius: 3px; }
+.psig-variation-fields { clear: both; padding-top: 6px; border-top: 1px solid #eee; }

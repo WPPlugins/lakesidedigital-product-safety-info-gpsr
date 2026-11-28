@@ -1,0 +1,9 @@
+.psig-safety-info { margin: 1.5em 0; }
+.psig-safety-info__content { display: grid; gap: 1.25em; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16em), 1fr)); }
+.psig-section__title { margin: 0 0 0.4em; font-size: 1em; }
+.psig-address { font-style: normal; }
+.psig-identifiers { display: grid; grid-template-columns: auto 1fr; gap: 0.2em 1em; margin: 0; }
+.psig-identifiers dt { font-weight: 600; }
+.psig-identifiers dd { margin: 0; }
+.psig-section--warnings, .psig-section--documents { grid-column: 1 / -1; }
+.psig-documents { margin: 0; padding-left: 1.2em; }
